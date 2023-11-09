@@ -2,7 +2,7 @@
 
 ## TIS created
 
-### Additions
+### Additions
 
 The technical interface specification (TIS) contains technical information from the DDNEA on:
 
