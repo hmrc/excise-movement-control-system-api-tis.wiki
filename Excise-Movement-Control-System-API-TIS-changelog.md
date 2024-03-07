@@ -1,3 +1,17 @@
+# 7 March 2024
+
+## Detailed process flows added
+
+### Additions
+* Validation Rules page has been added.
+* Detailed process flows have been added for 25 scenarios
+
+### Updates
+* The high-level process map has been updated.
+
+### What impact does this have?
+Detailed process flows are now available.
+
 # 30 September 2023
 
 ## Codelists added
