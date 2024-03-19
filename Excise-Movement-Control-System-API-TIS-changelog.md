@@ -1,3 +1,18 @@
+# 19 March 2024
+
+## Updates for FS4.1
+
+### Updates
+The following have been updated for FS4.1 based on DDNEA version 3.14
+* Message types
+* Conditions
+* Rules
+* Technical codelists
+* Business rules
+
+### What impact does this have?
+The documentation has been updated to match DDNEA version 3.14 for FS4.1
+
 # 7 March 2024
 
 ## Detailed process flows added
