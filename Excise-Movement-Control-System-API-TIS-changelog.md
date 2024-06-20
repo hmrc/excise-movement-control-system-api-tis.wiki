@@ -1,3 +1,13 @@
+# 20 June 2024
+
+## Formatting updates
+
+### Updates
+* The general formatting of the Technical Interface Specification has been tidied up
+
+### What impact does this have?
+The new format is easier to read and understand
+
 # 19 March 2024
 
 ## Updates for FS4.1
